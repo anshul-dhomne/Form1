@@ -1,0 +1,106 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+body {
+    margin: 0px;
+    padding: 0px;
+    background-color: #000;
+    color: #fff;
+    display: flex;
+    /* justify-content: center;
+    align-items: center; */
+    height: 100vh;
+
+}
+
+.container {
+    width: 1181px;
+    height: 712px;
+    margin-top: 154px;
+    margin-left: 198px;
+    border-width: 1px;
+}
+
+h2 {
+
+
+    font-family: Inter;
+    font-weight: 400;
+    font-size: 64px;
+    line-height: 100%;
+    letter-spacing: 0%;
+
+
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    width: 1177px;
+    height: 500px;
+    top: 278px;
+    left: 202px;
+    border-width: 1px;
+}
+
+::placeholder {
+    color: #fff;
+    font-family: Inter;
+    font-weight: 300;
+    font-style: Light;
+
+}
+
+label {
+    margin-top: 10px;
+    font-family: Inter;
+    font-weight: 300;
+
+}
+
+input {
+    background: none;
+    border: none;
+    border-bottom: 1px solid #fff;
+    color: #fff;
+    padding: 10px;
+    font-size: 16px;
+    outline: none;
+    font-family: Inter;
+    font-weight: 300;
+    font-style: Light;
+    font-size: 24px;
+    line-height: 100%;
+    letter-spacing: 0%;
+
+
+}
+
+.ratio-group,
+.checkbox {
+    margin-top: 20px;
+    background: none;
+    border: none;
+    font-family: Inter;
+    font-weight: 300;
+    font-style: Light;
+    font-size: 24px;
+    line-height: 100%;
+    letter-spacing: 0%;
+
+
+}
+
+button {
+    width: 226px;
+    height: 58px;
+    top: 808px;
+    left: 198px;
+    margin-top: 50px;
+    font-family: Inter;
+    font-weight: 300;
+    font-style: Light;
+    font-size: 24px;
+    line-height: 100%;
+    letter-spacing: 0%;
+
+}
